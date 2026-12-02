@@ -29,6 +29,7 @@ Accepted link formats: `https://github.com/owner/repo`, `github.com/owner/repo`,
 
 ```bash
 pip install repo-summary-mcp
+{ "mcpServers": { "repo-summary": { "command": "uvx", "args": ["repo-summary-mcp"] } } }
 ```
 
 ### Claude Desktop
@@ -79,3 +80,5 @@ pytest
 ## License
 
 MIT
+
+<!-- mcp-name: io.github.nameluqman/repo-summary-mcp -->
