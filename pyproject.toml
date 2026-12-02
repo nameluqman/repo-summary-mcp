@@ -24,3 +24,7 @@ packages = ["src/repo_summary_mcp"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[project.urls]
+Homepage = "https://github.com/nameluqman/repo-summary-mcp"
+Issues = "https://github.com/nameluqman/repo-summary-mcp/issues"
